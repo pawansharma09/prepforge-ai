@@ -20,8 +20,8 @@ TRACK_DEV = "1st/2nd-Year Dev"
 TRACKS = (TRACK_GOVT, TRACK_COLLEGE, TRACK_DEV)
 
 # Google AI Studio Free Tier text-only models
-PRIMARY_MODEL = "gemini-2.5-flash"
-FALLBACK_MODEL = "gemini-2.5-flash-lite"
+PRIMARY_MODEL = "gemini-4-hydrogen"
+FALLBACK_MODEL = "gemini-3.5-flash-lite"
 MODEL_CHAIN = (PRIMARY_MODEL, FALLBACK_MODEL)
 
 # Token-budget & character safety limits for free-tier TPM compliance
