@@ -1,6 +1,6 @@
 # PrepForge AI — Exam, Semester & Coding Mastery Engine
 
-**PrepForge AI** is a modular, production-ready EdTech SaaS application built with **Python**, **Streamlit**, **Pydantic v2**, **Altair**, **`fpdf2`**, and the official **`google-genai` SDK**—engineered to run 100% on the **Google AI Studio Free Tier** (`gemini-2.5-flash` with automatic `gemini-2.5-flash-lite` fallback).
+**PrepForge AI** is a modular, production-ready EdTech SaaS application built with **Python**, **Streamlit**, **Pydantic v2**, **Altair**, **`fpdf2`**, and the official **`google-genai` SDK**—engineered to run 100% on the **Google AI Studio Free Tier** (`gemini-4-flash` with automatic `gemini-3.8-flash-lite` fallback).
 
 ---
 
